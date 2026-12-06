@@ -4,12 +4,12 @@ $mailMessage = null;
 
 if (count($_POST))
 			{
-				////////// USTAWIENIA //////////
-				$email = 'darklepacz@gmail.com';	// Adres e-mail adresata
-				$subject = 'Zapytanie o usługę detailingu';	// Temat listu
-				$message = '<span class="text text-center">Wiadomość została wysłana!</span>';	// Komunikat
-				$error = 'Wystąpił błąd podczas wysyłania formularza';	// Komunikat błędu
-				$charset = 'UTF-8';	// Strona kodowa
+				////////// SETTINGS //////////
+				$email = 'info@reviveautodetailing.je';	// Recipient email address
+				$subject = 'Detailing service request';	// Email subject
+				$message = '<span class="text text-center">Your message has been sent!</span>';	// Success message
+				$error = 'There was an error sending the form.';	// Error message
+				$charset = 'UTF-8';	// Character encoding
 				//////////////////////////////
 				$head =
 					"MIME-Version: 1.0\r\n" .
