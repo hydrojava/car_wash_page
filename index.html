@@ -1,359 +1,184 @@
-<!-- <?php include 'form.php' ?> -->
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
   <head>
-    <script defer src="https://stats.reviveautodetailing.je/script.js" data-website-id="2800c874-577b-44cf-a785-5a690e141090"></script>
-    <title>Revive Auto Detailing</title>
-    <meta name="description" content="Professional auto detailing, paint correction, ceramic coating, interior cleaning, and wheel and trim restoration from Revive Auto Detailing.">
     <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="author" content="Revive Auto Detailing">
-    <!--[if IE]><meta http-equiv='X-UA-Compatible' content='IE=edge,chrome=1'><![endif]-->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <!-- Google fonts -->
-    <link href="https://fonts.googleapis.com/css?family=Audiowide|Lato:400,700&amp;subset=latin-ext" rel="stylesheet">
-
-    <!-- JavaScript -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.2.1/jquery.min.js"></script>
-    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/js/bootstrap.min.js"></script>
-    <script src="2-js/scrollreveal.min.js"></script>
-    <script src="2-js/scroll.js"></script>
-    <script src="2-js/app.min.js"></script>
-    <script async defer
-    src="https://maps.googleapis.com/maps/api/js?key=AIzaSyBvSUS3JqjTKqqA35cu1pHhot1x_ik7ADA&callback=initMap">
-    </script>
-
-
-
-    <!-- CSS -->
-    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.7/css/bootstrap.min.css">
-    <link rel="stylesheet" href="1-css/fontello.min.css">
-    <link rel="stylesheet" href="1-css/app.min.css" expires>
-    <link rel="stylesheet" href="1-css/app_responsive.min.css">
-
-
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#111111">
+    <meta name="description" content="Revive Auto Detailing in Jersey. Every detail matters. Explore exterior, interior and full car detailing, then book directly by WhatsApp or phone.">
+    <title>Revive Auto Detailing | Every Detail Matters</title>
+    <link rel="canonical" href="https://reviveautodetailing.je/">
+    <link rel="stylesheet" href="site.css">
+    <script src="site.js" defer></script>
   </head>
   <body>
-    <div class="page-wrapper">
+    <a class="skip-link" href="#main">Skip to content</a>
 
-      <!-- Section intro -->
-      <section class="section" id="intro">
-        <div class="section-overlay intro-overlay">
+    <header class="site-header">
+      <a class="brand" href="#home" aria-label="Revive Auto Detailing home">
+        <img class="brand-logo" src="3-img/revive-auto-detailing-logo.svg" alt="">
+        <span class="brand-name"><strong>REVIVE</strong><small>AUTO DETAILING</small></span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+        <span class="sr-only">Open navigation</span>
+        <span></span><span></span>
+      </button>
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+        <a href="#prices">Prices</a>
+        <a href="#about">About</a>
+        <a href="#photos">Photos</a>
+        <a href="#contact">Contact</a>
+        <a class="nav-book" href="#contact">Book now <span aria-hidden="true">↗</span></a>
+      </nav>
+    </header>
 
-          <!-- Navigation panel -->
-          <nav class="navbar navbar-default navbar-fixed-top navbar-custom">
-            <div class="container-fluid">
-              <div class="navbar-header">
-                <button class="navbar-toggle" data-toggle="collapse" data-target="#mynavbar-content">
-                  <span class="icon-bar"></span>
-                  <span class="icon-bar"></span>
-                  <span class="icon-bar"></span>
-                </button>
-                <a class="navbar-brand" href="#">
-                    <span>Revive Auto Detailing</span>
-                </a><!-- /.navar-brand -->
-              </div><!-- .navbar-header end -->
-
-              <div class="collapse navbar-collapse" id="mynavbar-content">
-                <ul class="nav navbar-nav navbar-right">
-                  <li><a id="link1" href="#intro">HOME</a></li>
-                  <li><a id="link2" href="#about-me">ABOUT</a></li>
-                  <li><a id="link4" href="#pricelist">PRICING</a></li>
-                  <li><a id="link5" href="#contact">CONTACT</a></li>
-                </ul>
-              </div><!-- /.collapse navbar -->
-            </div><!-- /.container-fluid end -->
-          </nav><!-- /.navbar end -->
-
-          <div class="container">
-            <div class="row">
-              <div class="col-md-12">
-                <div class="intro-container-outer">
-                  <div class="intro-container-inner">
-                    <h2>Revive Auto Detailing</h2>
-                    <p class="p-logo-descr">Precision detailing. Restored brilliance.<br>Professional care for every vehicle.</p>
-                    <div class="intro-buttons">
-                      <a id="link6" href="#contact" class="btn-basic">CONTACT</a>
-                      <span class="hidden-xs"></span>
-                      <a id="link7" href="#pricelist" class="btn-basic">PRICING</a>
-                    </div><!--intro-buttons -->
-                  </div><!-- /.intro-container-inner -->
-                </div><!-- /.intro-container-outer -->
-              </div><!-- /.col-md-12 -->
-            </div><!-- /.row -->
-          </div><!-- /.container -->
-        </div><!-- /.intro-overlay -->
-      </section><!-- /.section #intro -->
-
-      <!-- Section #about-me -->
-      <section id="about-me">
-        <div class="container">
-          <div class="row">
-            <div class="content-container">
-              <div class="about-me-inner">
-                <h3>About Revive</h3>
-                <div class="col-md-4 col-sm-6">
-                  <p class="text">
-                    Revive Auto Detailing was built around a simple idea: every vehicle deserves meticulous, professional care. We focus on the details that transform a well-used car into something you are proud to drive and enjoy every day.
-                  </p>
-                </div><!-- /.col-md-4 -->
-                <div class="col-md-4 col-sm-6">
-                  <p class="text">
-                    Our detailing experience covers paint preparation, safe washing, deep interior cleaning, wheel care, and long-lasting protection. Every treatment is tailored to the vehicle's condition and the finish you want to maintain.
-                  </p>
-                </div><!-- ./ col-md-4 -->
-                <div class="col-md-4 col-sm-12">
-                  <p class="text">
-                    At Revive, we combine proven techniques with premium products and careful workmanship. From routine maintenance washes to paint restoration and interior revival, we deliver a clean that lasts and results you can see.
-                  </p>
-                </div><!-- /.col-md-4 -->
-                <div class="clearer"></div>
-              </div><!-- /.about-me-inner -->
-
-            </div><!-- /.content-container -->
-          </div><!-- /.row -->
-          <div class="row">
-            <div class="col-md-12">
-              <div class="icons-wrapper">
-                <div class="row">
-                  <div class="col-md-3 col-sm-3 col-xs-6">
-                    <div class="icons-wrapper-icon text"><span class="icon-heart text"></span></div>
-                    <div class="icons-descr text">Passion for cars</div>
-                  </div><!-- /. col-md-3 -->
-                  <div class="col-md-3 col-sm-3 col-xs-6">
-                    <div class="icons-wrapper-icon text"><span class="icon-puzzle text"></div>
-                    <div class="icons-descr text">Attention to detail</div>
-                  </div><!-- /.col-md-3 -->
-                  <div class="col-md-3 col-sm-3 col-xs-6">
-                    <div class="icons-wrapper-icon text"><span class="icon-drop text"></div>
-                    <div class="icons-descr text">Premium products</div>
-                  </div><!-- /.col-md-3 -->
-                  <div class="col-md-3 col-sm-3 col-xs-6">
-                    <div class="icons-wrapper-icon text"><span class="icon-handshake text"></div>
-                    <div class="icons-descr text">Professional service</div>
-                  </div><!-- /.col-md-3 -->
-                </div><!-- /.row -->
-              </div><!-- /.icons-wrapper -->
-            </div><!-- /.col-md-12 -->
-          </div><!-- /.row -->
-          <div class="row">
-            <div class="about-me-images">
-              <div class="col-md-3 col-sm-6 col-xs-12">
-                <div class="image-wrapper">
-                  <div class="image-img img-responsive img-center" id="image-img1"></div>
-                </div><!-- /.image-wrapper -->
-              </div><!-- /. col-md-3 -->
-              <div class="col-md-3 col-sm-6 col-xs-12">
-                <div class="image-wrapper">
-                  <div class="image-img img-responsive img-center" id="image-img2"></div>
-                </div><!-- /.image-wrapper -->
-              </div><!-- /. col-md-3 -->
-              <div class="col-md-3 col-sm-6 col-xs-12">
-                <div class="image-wrapper">
-                  <div class="image-img img-responsive img-center" id="image-img3"></div>
-                </div><!-- /.image-wrapper -->
-              </div><!-- /. col-md-3 -->
-              <div class="col-md-3 col-sm-6 col-xs-12">
-                <div class="image-wrapper">
-                  <div class="image-img img-responsive img-center" id="image-img4"></div>
-                </div><!-- /.image-wrapper -->
-              </div><!-- /. col-md-3 -->
-              <div class="clearer"></div>
-            </div><!-- /.about-me-images -->
-          </div><!-- /.row -->
-        </div><!-- /.container -->
-      </section><!-- /.section #about-me -->
-
-      <!-- Section #testimonial -->
-      <section class="section" id="testimonial">
-        <div class="section-overlay testimonial-overlay">
-          <div class="container">
-            <div class="row">
-              <div class="icons-testimonial-wraper">
-                <div class="col-md-4 col-sm-4 col-xs-12 icons-testmionial-outer">
-                  <div class="icons-testmionial-inner">
-                      <div class="icons-wrapper-icon text"><span class="icon-wrench text"></span></div>
-                      <div class="icons-descr text">Professional equipment</div>
-                  </div><!-- /.icons-testimonial-inner -->
-                </div><!-- /.col-md-4 -->
-                <div class="col-md-4 col-sm-4 col-xs-12 icons-testmionial-outer">
-                  <div class="icons-testmionial-inner">
-                      <div class="icons-wrapper-icon text"><span class="icon-pipette text"></span></div>
-                      <div class="icons-descr text">Trusted detailing products</div>
-                  </div><!-- /.icons-testimonial-inner -->
-                </div><!-- /.col-md-4 -->
-                <div class="col-md-4 col-sm-4 col-xs-12 icons-testmionial-outer">
-                  <div class="icons-testmionial-inner">
-                      <div class="icons-wrapper-icon text"><span class="icon-smile text"></span></div>
-                      <div class="icons-descr text">Satisfaction guaranteed</div>
-                  </div><!-- /.icons-testimonial-inner -->
-                </div><!-- /.col-md-4 -->
-              </div><!-- /.icon-testimonial-wraper -->
-            </div><!-- /.row -->
-          </div><!-- /.container -->
-        </div><!-- /.section-overlay testimonial-overlay -->
-      </section><!-- /.section #testimonial -->
-
-      <!-- Section .black-section -->
-      <section class="black-section">
-        <div class="container">
-          <div class="row">
-            <div class="col-md-3 col-sm-6 col-md-offset-3">
-              <div class="content-container">
-                <h4>Want to know more?</h4>
-                <a id="link8" href="#contact" class="btn-basic">ASK NOW</a>
-              </div><!-- /.content-container -->
-            </div><!-- /.col-md-6 -->
-            <div class="col-md-3 col-sm-6">
-              <div class="content-container">
-                <h4>See our work</h4>
-                <a id="link8" href="#about-me" class="btn-basic">OUR DETAILS</a>
-              </div><!-- /.content-container -->
-            </div><!-- /.col-md-6 -->
-          </div><!-- /.row -->
-        </div><!-- /.container -->
+    <main id="main">
+      <section class="hero" id="home">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Auto detailing · Jersey</p>
+          <h1>Every Detail<br><span>Matters.</span></h1>
+          <p class="hero-intro">Professional detailing. A car you’ll love to drive again.</p>
+          <a class="button button-primary hero-button" href="#prices">View prices &amp; book now <span aria-hidden="true">↗</span></a>
+          <a class="hero-phone" href="tel:+447797767163">Prefer to call? <strong>07797 767163</strong></a>
+        </div>
+        <div class="hero-visual">
+          <img src="3-img/intro_bg6.jpg" alt="Blue car in the city" fetchpriority="high">
+          <div class="hero-image-label"><span class="status-dot"></span> Jersey, Channel Islands</div>
+          <span class="hero-index" aria-hidden="true">01 / 03</span>
+        </div>
+        <div class="hero-bottom">
+          <span>Care in every curve</span>
+          <a href="#prices">Explore our detailing <span aria-hidden="true">↓</span></a>
+        </div>
       </section>
 
-      <!-- Section #pricelist -->
-      <section id="pricelist">
-        <div class="container-fluid">
-          <div class="content-container">
-            <div class="row">
-              <div class="content-outer pricelist-outer">
-                <h3>Service Pricing</h3>
-                <div class="col-md-12">
-                  <div class="content-outer">
-                    <h4>Detailing Packages</h4>
-                    <ul class="text">
-                      <li><span class="prlst-product">Exterior detail</span><span class="prlst-price">- £35</span></li>
-                      <li><span class="prlst-product">Interior detail</span><span class="prlst-price">- £45</span></li>
-                      <li><span class="prlst-product">Full car detail</span><span class="prlst-price">- £80</span></li>
-                      <div class="clearer"></div>
-                    </ul><!-- /ul.text -->
-                  </div><!-- /.content-outer -->
-                </div><!-- /.col-md-12 -->
-              </div><!-- /.content-outer -->
-            </div><!-- /.row -->
-          </div><!-- /.content-container -->
-        </div><!-- /.contaier -->
+      <section class="quick-points" aria-label="Why choose Revive">
+        <p><span>01</span> Thoughtful, careful detailing</p>
+        <p><span>02</span> Straightforward prices</p>
+        <p><span>03</span> Proudly based in Jersey</p>
       </section>
 
-      <!-- Section #contact -->
-      <section id="contact">
-        <div class="container">
-          <div class="content-container">
-            <div class="row">
-              <div class="content-outer">
-                <h3>Contact</h3>
-                <div class="col-md-6">
-                  <div class="col-md-12">
-                    <div class="contact-inner">
-                      <a href="tel:+4407700734112">
-                        <span class="icons-wrapper-icon text">
-                          <span class="icon-phone text"></span>
-                        </span>
-                        <span class="icons-descr text">Phone: +44 07700 734112</span>
-                      </a>
-                    </div><!-- /.contact-inner -->
-                  </div><!-- /.col-md-12 -->
-                  <div class="col-md-12">
-                    <div class="contact-inner">
-                      <a href="mailto:info@reviveautodetailing.je?subject=Detailing%20service%20request">
-                        <span class="icons-wrapper-icon text">
-                          <span class="icon-mail text"></span>
-                        </span>
-                        <span class="icons-descr text">Email: info@reviveautodetailing.je</span>
-                      </a>
-                    </div><!-- /.contact-inner -->
-                  </div><!-- /.col-md-12 -->
-                </div><!-- /.col-md-6 -->
-                <div class="col-md-6">
-									<form method="post" class="contact-form" id="contact_form">
-										
-										<div class="col-md-12">
-											<!-- <?php if ($mailMessage): ?>
-												<span class="form-message"><?php echo $mailMessage; ?></span>
-											<?php endif; ?> -->
-											<!-- name -->
-											<div class="form-group">
-												<input type="text" name="name" id="name" class="inpt-field" placeholder="FULL NAME" required>
-											</div><!-- /.form-group -->
-
-										</div><!-- /.col-md-12 -->
-
-										<div class="col-md-12">
-
-											<!-- email -->
-											<div class="form-group">
-												<input type="text" name="email" id="email" class="inpt-field" placeholder="EMAIL" required>
-											</div><!-- /.form-group -->
-
-										</div><!-- /.col-md-12 -->
-
-										<div class="col-md-12">
-
-											<!-- message -->
-											<div class="form-group">
-												<textarea type="message" name="message" id="message" class="inpt-field" placeholder="MESSAGE" required></textarea>
-											</div><!-- /.form-group -->
-
-											<div class="form-group">
-												<div class="col-md-6 col-sm-6 col-xs-12">
-
-													<!-- form tip -->
-													<div class="form-tip">
-														<span class="icon-info text"></span>
-														<span class="text">All fields are required</span>
-													</div><!-- /.form-tip -->
-
-												</div><!-- /.col-md-6 -->
-												<div class="col-md-6 col-sm-6 col-xs-12">
-
-													<!-- Send button -->
-													<div class="align-right">
-														<input type="submit" class="btn-basic btn-send" value="SEND EMAIL"></input>
-													</div><!-- align-right -->
-
-												</div><!-- /.col-md-6 -->
-												<div class="clearer"></div>
-											</div><!-- /.form-group -->
-
-										</div><!-- /.col-md-12 -->
-									</form><!-- /.contact-form -->
-                </div><!-- /.col-md-6 -->
-              </div><!-- /.content-outer -->
-            </div><!-- /.row -->
-          </div><!-- /.content-outer -->
-        </div><!-- /.container -->
+      <section class="section prices-section" id="prices">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow"><span class="eyebrow-line"></span> The right detail for your car</p>
+            <h2>Clear prices.<br><span>Beautiful results.</span></h2>
+          </div>
+          <a class="text-link" href="pricing.html">View full pricing <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="price-grid">
+          <article class="price-card">
+            <p class="card-number">01 <span>Exterior</span></p>
+            <h3>Exterior Detail</h3>
+            <p class="price">£35</p>
+            <a class="text-link" href="pricing.html#exterior-detail">See what’s included <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="price-card">
+            <p class="card-number">02 <span>Interior</span></p>
+            <h3>Interior Detail</h3>
+            <p class="price">£45</p>
+            <a class="text-link" href="pricing.html#interior-detail">See what’s included <span aria-hidden="true">↗</span></a>
+          </article>
+          <article class="price-card price-card-featured">
+            <p class="card-number">03 <span>Complete</span></p>
+            <h3>Full Car Detail</h3>
+            <p class="price">£80</p>
+            <a class="text-link" href="pricing.html#full-car-detail">See what’s included <span aria-hidden="true">↗</span></a>
+          </article>
+        </div>
+        <div class="price-footer">
+          <p>Not sure which one you need? Ask us and we’ll help.</p>
+          <a class="button button-outline" href="https://wa.me/447797767163?text=Hi%20Revive%2C%20could%20you%20help%20me%20choose%20a%20detail%3F" target="_blank" rel="noopener noreferrer">Ask on WhatsApp <span aria-hidden="true">↗</span></a>
+        </div>
       </section>
 
-      <!-- Section footer -->
-      <footer>
-        <div class="container">
-          <div class="row">
-            <div class="content-container">
-              <div class="col-md-12">
-                <a href="#intro">
-                  <h2>Revive Auto Detailing</h2>
-                  <p class="text text-center">Precision detailing. Restored brilliance.<br>Professional care for every vehicle.</p>
-                </a>
-              </div><!-- /.col-md-12 -->
-            </div><!-- /.content-container -->
-          </div><!-- /.row -->
-          <div class="row">
-            <div class="col-md-12">
-              <p class="text text-center">&copy Copyright Revive Auto Detailing - 2026</p>
-            </div><!-- /.col-md-12 -->
-          </div><!-- /.row -->
-        </div><!-- /.container -->
-      </footer><!-- /footer-->
-    </div><!-- /.page-wrapper -->
-    
-     <!-- <?php if ($mailMessage): ?>
-	  	<script>
-		  	window.onload = function() { document.querySelector('#contact').scrollIntoView(); }
-			</script>
-    <?php endif; ?> -->
+      <section class="photo-section" id="photos">
+        <div class="photo-heading">
+          <p class="eyebrow"><span class="eyebrow-line"></span> The details make the difference</p>
+          <h2>Made to look<br><span>like new.</span></h2>
+          <p>Thoughtful care for every part of your vehicle.</p>
+        </div>
+        <div class="photo-grid">
+          <figure class="photo-card photo-card-large">
+            <img src="3-img/bw_photos/audi.jpg" alt="Close-up of a detailed car exterior" loading="lazy">
+            <figcaption><span>01</span> Exterior care</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="3-img/bw_photos/audi_interior.jpg" alt="Close-up of a car interior" loading="lazy">
+            <figcaption><span>02</span> Interior care</figcaption>
+          </figure>
+          <figure class="photo-card">
+            <img src="3-img/bw_photos/bmw.jpg" alt="Close-up of a car's front end" loading="lazy">
+            <figcaption><span>03</span> The finishing touches</figcaption>
+          </figure>
+        </div>
+        <p class="photo-note">A few images to set the scene. We’ll add Revive’s own vehicle photos as they’re ready.</p>
+      </section>
+
+      <section class="about-section section" id="about">
+        <div class="about-label">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A little about us</p>
+          <h2>More than<br>a car wash.</h2>
+          <span class="about-location">Jersey, Channel Islands</span>
+        </div>
+        <div class="about-copy">
+          <p>Revive Auto Detailing was founded through a shared passion for cars and a belief in the transformation professional detailing can achieve. We set out to build a business customers can rely on, with care and precision in every job.</p>
+          <p>For us, the difference is in the details. We take pride in every vehicle entrusted to us and are committed to exceptional service, honest work and lasting relationships here in Jersey.</p>
+          <p class="about-signoff">Revive Auto Detailing <span>·</span> Every Detail Matters.</p>
+        </div>
+      </section>
+
+      <section class="contact-section" id="contact">
+        <div class="contact-intro">
+          <p class="eyebrow"><span class="eyebrow-line"></span> Your car’s next chapter</p>
+          <h2>Ready for a<br><span>revival?</span></h2>
+          <p>Choose how you’d like to get in touch. We’ll help you find a time that works.</p>
+          <div class="contact-actions">
+            <a class="button button-primary" href="https://wa.me/447797767163?text=Hi%20Revive%2C%20I%27d%20like%20to%20book%20a%20detail." target="_blank" rel="noopener noreferrer">Message on WhatsApp <span aria-hidden="true">↗</span></a>
+            <a class="button button-light" href="tel:+447797767163">Call 07797 767163 <span aria-hidden="true">↗</span></a>
+          </div>
+          <a class="instagram-link" href="https://www.instagram.com/reviveautodetailing.je" target="_blank" rel="noopener noreferrer">Follow along on Instagram <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="contact-form-wrap">
+          <p class="form-kicker">Rather send a message?</p>
+          <h3>We’ll get back to you.</h3>
+          <p class="form-copy">Tell us a little about what your car needs and we’ll be in touch.</p>
+          <p class="form-feedback" id="contact-feedback" aria-live="polite"></p>
+          <form action="form.php" method="post">
+            <label for="name">Your name</label>
+            <input id="name" name="name" type="text" autocomplete="name" maxlength="100" required>
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" maxlength="254" required>
+            <label for="service">What are you interested in?</label>
+            <select id="service" name="service">
+              <option value="">Choose a service (optional)</option>
+              <option value="Exterior Detail">Exterior Detail</option>
+              <option value="Interior Detail">Interior Detail</option>
+              <option value="Full Car Detail">Full Car Detail</option>
+              <option value="Not sure yet">Not sure yet</option>
+            </select>
+            <label for="message">Your message</label>
+            <textarea id="message" name="message" rows="3" maxlength="2000" required></textarea>
+            <div class="form-trap" aria-hidden="true">
+              <label for="company">Leave this field empty</label>
+              <input id="company" name="company" tabindex="-1" autocomplete="off">
+            </div>
+            <button class="button button-primary form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="brand footer-brand" href="#home" aria-label="Back to top">
+        <img class="brand-logo" src="3-img/revive-auto-detailing-logo.svg" alt="">
+        <span class="brand-name"><strong>REVIVE</strong><small>AUTO DETAILING</small></span>
+      </a>
+      <p>Every Detail Matters. <span>Jersey, Channel Islands</span></p>
+      <a href="tel:+447797767163">07797 767163</a>
+      <a class="qr-download" href="3-img/revive-website-qr.svg" download>Website QR code <span aria-hidden="true">↗</span></a>
+      <small>© <span id="current-year">2026</span> Revive Auto Detailing</small>
+    </footer>
+
+    <a class="mobile-book" href="#contact">Book your revival <span aria-hidden="true">↗</span></a>
   </body>
 </html>
