@@ -77,8 +77,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   transition: background .2s ease, border-color .2s ease;
 }
 .nav-book:hover { border-color: var(--red); background: var(--red); }
-.nav-book span { margin-left: 9px; color: var(--red); }
-.nav-book:hover span { color: #fff; }
 .menu-toggle { display: none; }
 
 .hero {
@@ -128,7 +126,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
   transition: transform .2s ease, background .2s ease, border-color .2s ease;
 }
 .button:hover { transform: translateY(-2px); }
-.button span { font-size: 18px; }
 .button-primary { background: var(--red); color: #fff; }
 .button-primary:hover { background: #c91e25; }
 .hero-button { min-width: 260px; min-height: 62px; font-size: 14px; }
@@ -201,7 +198,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .section-heading h2, .about-label h2 { font-size: clamp(43px, 5vw, 68px); }
 .section-heading h2 span { color: var(--red); }
 .text-link { display: inline-flex; align-items: center; gap: 15px; color: inherit; font-size: 12px; font-weight: 700; transition: color .2s ease; }
-.text-link span { color: var(--red); font-size: 18px; }
 .price-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; }
 .price-card {
   min-height: 260px;
@@ -252,7 +248,6 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button-light { min-height: 54px; border-color: #6a6865; color: #fff; }
 .button-light:hover { border-color: #fff; background: #222; }
 .instagram-link { display: inline-flex; gap: 10px; margin-top: 26px; color: #b9b6b2; font-size: 12px; transition: color .2s ease; }
-.instagram-link span { color: var(--red); }
 .contact-form-wrap { padding: 29px clamp(22px, 4vw, 48px) 34px; background: #f3f1ed; color: var(--ink); }
 .form-kicker { margin: 0 0 8px; color: var(--red); font-size: 10px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; }
 .contact-form-wrap h3 { margin: 0; font-size: 25px; letter-spacing: -.04em; }
